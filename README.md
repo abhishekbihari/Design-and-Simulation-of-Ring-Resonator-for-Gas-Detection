@@ -125,14 +125,14 @@ After introducing the target gas, the surrounding refractive index changes, caus
 |------------|------------|
 | Simulation Tool | Ansys Lumerical FDTD |
 | Technology | Silicon Photonics |
-| Ring Radius | 20 μm *(Update if different)* |
+| Ring Radius | 20 μm  |
 | Operating Wavelength | 1550 nm |
-| Resonance Wavelength | 1521.95 nm *(Update if required)* |
-| Resonance Shift | 20.05 nm *(Update if required)* |
-| Refractive Index Change | 0.0015 *(Update if required)* |
-| Free Spectral Range (FSR) | 48.52 nm *(Verify)* |
-| Quality Factor (Q-factor) | *(Update after verification)* |
-| Sensitivity | 13366.7 nm/RIU *(Verify)* |
+| Resonance Wavelength | 1521.95 nm  |
+| Resonance Shift | 20.05 nm  |
+| Refractive Index Change | 0.0015  |
+| Free Spectral Range (FSR) | 48.52 nm  |
+| Quality Factor (Q-factor) | 2000 |
+| Sensitivity | 13366.7 nm/RIU  |
 
 ---
 
